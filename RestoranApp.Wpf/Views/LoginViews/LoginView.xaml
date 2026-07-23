@@ -1,0 +1,271 @@
+﻿<Window x:Class="RestoranApp.Wpf.Views.LoginViews.LoginView"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:materialDesign="http://materialdesigninxaml.net/winfx/xaml/themes"
+        mc:Ignorable="d"
+        WindowStartupLocation="CenterScreen"
+        WindowStyle="None"
+        ResizeMode="NoResize"
+        Background="Transparent"
+        AllowsTransparency="True"
+        Title="Restoran App - Giriş"
+        Height="520" Width="900"
+        KeyDown="Window_KeyDown"
+        TextElement.FontFamily="{DynamicResource MaterialDesignFont}">
+
+    <Window.Resources>
+        <Style x:Key="TitleBarButtonStyle" TargetType="Button"
+               BasedOn="{StaticResource MaterialDesignFlatButton}">
+            <Setter Property="Foreground" Value="#B0B8C8"/>
+            <Setter Property="Width" Value="46"/>
+            <Setter Property="Height" Value="46"/>
+            <Setter Property="Padding" Value="0"/>
+            <Setter Property="materialDesign:ButtonAssist.CornerRadius" Value="0"/>
+            <Setter Property="materialDesign:RippleAssist.Feedback" Value="White"/>
+        </Style>
+    </Window.Resources>
+
+    <materialDesign:Card UniformCornerRadius="12"
+                         materialDesign:ElevationAssist.Elevation="Dp8"
+                         Background="White">
+        <Grid>
+            <Grid.ColumnDefinitions>
+                <!-- Sol: Görsel Panel -->
+                <ColumnDefinition Width="420"/>
+                <!-- Sağ: Form Panel -->
+                <ColumnDefinition Width="*"/>
+            </Grid.ColumnDefinitions>
+            <Grid.RowDefinitions>
+                <RowDefinition Height="46"/>
+                <RowDefinition Height="*"/>
+            </Grid.RowDefinitions>
+
+            <!-- ══════════════════════════════════════════ -->
+            <!--              TITLE BAR                     -->
+            <!-- ══════════════════════════════════════════ -->
+            <Border Grid.Row="0" Grid.ColumnSpan="2"
+                    Background="#1C1C1F"
+                    CornerRadius="12,12,0,0"
+                    MouseLeftButtonDown="TitleBar_MouseLeftButtonDown">
+                <Grid>
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="*"/>
+                        <ColumnDefinition Width="Auto"/>
+                    </Grid.ColumnDefinitions>
+
+                    <StackPanel Grid.Column="0"
+                                Orientation="Horizontal"
+                                VerticalAlignment="Center"
+                                Margin="16,0">
+                        <materialDesign:Card Background="#1565C0"
+                                             UniformCornerRadius="6"
+                                             Width="26" Height="26"
+                                             Margin="0,0,10,0"
+                                             materialDesign:ElevationAssist.Elevation="Dp0">
+                            <materialDesign:PackIcon Kind="Silverware"
+                                                     Foreground="White"
+                                                     Width="16" Height="16"
+                                                     HorizontalAlignment="Center"
+                                                     VerticalAlignment="Center"/>
+                        </materialDesign:Card>
+                        <TextBlock Text="RESTORAN APP"
+                                   Foreground="White"
+                                   FontSize="13"
+                                   FontWeight="Bold"
+                                   VerticalAlignment="Center"/>
+                    </StackPanel>
+
+                    <StackPanel Grid.Column="1" Orientation="Horizontal">
+                        <Button Style="{StaticResource TitleBarButtonStyle}"
+                                Click="MinimizeButton_Click"
+                                ToolTip="Küçült">
+                            <materialDesign:PackIcon Kind="WindowMinimize"
+                                                     Width="16" Height="16"/>
+                        </Button>
+                        <Button Style="{StaticResource TitleBarButtonStyle}"
+                                Click="CloseButton_Click"
+                                Foreground="#EF5350"
+                                ToolTip="Kapat">
+                            <materialDesign:PackIcon Kind="WindowClose"
+                                                     Width="16" Height="16"/>
+                        </Button>
+                    </StackPanel>
+                </Grid>
+            </Border>
+
+            <!-- ══════════════════════════════════════════ -->
+            <!--           SOL: GÖRSEL PANEL                -->
+            <!-- ══════════════════════════════════════════ -->
+            <Border Grid.Row="1" Grid.Column="0"
+                    Background="#1C1C1F"
+                    CornerRadius="0,0,0,12">
+                <Grid>
+                    <!-- Dekoratif daireler -->
+                    <Ellipse Width="300" Height="300"
+                             Fill="#1565C0"
+                             Opacity="0.08"
+                             HorizontalAlignment="Center"
+                             VerticalAlignment="Center"
+                             Margin="-60,-80,0,0"/>
+                    <Ellipse Width="200" Height="200"
+                             Fill="#1565C0"
+                             Opacity="0.1"
+                             HorizontalAlignment="Right"
+                             VerticalAlignment="Bottom"
+                             Margin="0,0,-40,-40"/>
+                    <Ellipse Width="120" Height="120"
+                             Fill="#1E88E5"
+                             Opacity="0.12"
+                             HorizontalAlignment="Left"
+                             VerticalAlignment="Top"
+                             Margin="-30,20,0,0"/>
+
+                    <!-- İçerik -->
+                    <StackPanel VerticalAlignment="Center"
+                                HorizontalAlignment="Center"
+                                Margin="40">
+
+                        <!-- Logo -->
+                        <materialDesign:Card Background="#1565C0"
+                                             UniformCornerRadius="20"
+                                             Width="72" Height="72"
+                                             HorizontalAlignment="Center"
+                                             Margin="0,0,0,24"
+                                             materialDesign:ElevationAssist.Elevation="Dp4">
+                            <materialDesign:PackIcon Kind="Silverware"
+                                                     Foreground="White"
+                                                     Width="42" Height="42"
+                                                     HorizontalAlignment="Center"
+                                                     VerticalAlignment="Center"/>
+                        </materialDesign:Card>
+
+                        <TextBlock Text="Hoş Geldiniz"
+                                   Foreground="White"
+                                   FontSize="28"
+                                   FontWeight="Bold"
+                                   HorizontalAlignment="Center"
+                                   Margin="0,0,0,12"/>
+
+                        <TextBlock Text="Restoran yönetim sistemine&#x0a;giriş yapın."
+                                   Foreground="#6B7280"
+                                   FontSize="14"
+                                   HorizontalAlignment="Center"
+                                   TextAlignment="Center"
+                                   LineHeight="22"/>
+
+                        <!-- Alt bilgi kartları -->
+                        <StackPanel Margin="0,40,0,0">
+                            <Border Background="#2A2A30"
+                                    CornerRadius="8"
+                                    Padding="16,12"
+                                    Margin="0,0,0,10">
+                                <StackPanel Orientation="Horizontal">
+                                    <materialDesign:PackIcon Kind="ShieldCheckOutline"
+                                                             Foreground="#1E88E5"
+                                                             Width="20" Height="20"
+                                                             Margin="0,0,12,0"
+                                                             VerticalAlignment="Center"/>
+                                    <TextBlock Text="Güvenli giriş"
+                                               Foreground="#9CA3AF"
+                                               FontSize="13"
+                                               VerticalAlignment="Center"/>
+                                </StackPanel>
+                            </Border>
+                            <Border Background="#2A2A30"
+                                    CornerRadius="8"
+                                    Padding="16,12">
+                                <StackPanel Orientation="Horizontal">
+                                    <materialDesign:PackIcon Kind="AccountGroup"
+                                                             Foreground="#1E88E5"
+                                                             Width="20" Height="20"
+                                                             Margin="0,0,12,0"
+                                                             VerticalAlignment="Center"/>
+                                    <TextBlock Text="Rol tabanlı erişim"
+                                               Foreground="#9CA3AF"
+                                               FontSize="13"
+                                               VerticalAlignment="Center"/>
+                                </StackPanel>
+                            </Border>
+                        </StackPanel>
+                    </StackPanel>
+                </Grid>
+            </Border>
+
+            <!-- ══════════════════════════════════════════ -->
+            <!--           SAĞ: GİRİŞ FORMU                -->
+            <!-- ══════════════════════════════════════════ -->
+            <Border Grid.Row="1" Grid.Column="1"
+                    Background="White"
+                    CornerRadius="0,0,12,0">
+                <StackPanel VerticalAlignment="Center"
+                            Margin="50,0">
+
+                    <TextBlock Text="Giriş Yap"
+                               FontSize="26"
+                               FontWeight="Bold"
+                               Foreground="#1A1A2E"
+                               Margin="0,0,0,6"/>
+
+                    <TextBlock Text="Devam etmek için bilgilerinizi giriniz."
+                               FontSize="13"
+                               Foreground="#6B7280"
+                               Margin="0,0,0,36"/>
+
+                    <!-- Kullanıcı Adı -->
+                    <TextBlock Text="Kullanıcı Adı"
+                               FontSize="12"
+                               FontWeight="SemiBold"
+                               Foreground="#374151"
+                               Margin="0,0,0,6"/>
+                    <TextBox x:Name="KullaniciAdiBox"
+                             Height="48"
+                             Margin="0,0,0,20"
+                             FontSize="14"
+                             Padding="12,0"
+                             materialDesign:HintAssist.Hint="Kullanıcı adınızı giriniz"
+                             Style="{StaticResource MaterialDesignOutlinedTextBox}"
+                             Text="{Binding KullaniciAdi, UpdateSourceTrigger=PropertyChanged}"/>
+
+                    <!-- Şifre -->
+                    <TextBlock Text="Şifre"
+                               FontSize="12"
+                               FontWeight="SemiBold"
+                               Foreground="#374151"
+                               Margin="0,0,0,6"/>
+                    <PasswordBox x:Name="SifreBox"
+                                 Height="48"
+                                 Margin="0,0,0,32"
+                                 FontSize="14"
+                                 Padding="12,0"
+                                 materialDesign:HintAssist.Hint="Şifrenizi giriniz"
+                                 Style="{StaticResource MaterialDesignOutlinedPasswordBox}"/>
+
+                    <!-- Hata mesajı -->
+                    <TextBlock x:Name="HataMesaji"
+                               Foreground="#EF5350"
+                               FontSize="12"
+                               Margin="0,-20,0,10"
+                               Visibility="Collapsed"/>
+
+                    <!-- Giriş Butonu -->
+                    <Button x:Name="GirisButton"
+                            Content="GİRİŞ YAP"
+                            Height="48"
+                            FontSize="14"
+                            FontWeight="Bold"
+                            Style="{StaticResource MaterialDesignRaisedButton}"
+                            Background="#1565C0"
+                            BorderBrush="#1565C0"
+                            Foreground="White"
+                            materialDesign:ButtonAssist.CornerRadius="8"
+                            materialDesign:ElevationAssist.Elevation="Dp2"
+                            Click="GirisYapButton_Click"/>
+
+                </StackPanel>
+            </Border>
+
+        </Grid>
+    </materialDesign:Card>
+</Window>

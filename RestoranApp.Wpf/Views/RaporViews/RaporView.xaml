@@ -1,0 +1,443 @@
+﻿<UserControl x:Class="RestoranApp.Wpf.Views.RaporViews.RaporView"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+             xmlns:materialDesign="http://materialdesigninxaml.net/winfx/xaml/themes"
+             mc:Ignorable="d"
+             d:DesignHeight="800" d:DesignWidth="1100">
+
+    <Grid Margin="24">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <!-- Başlık + Filtre -->
+            <RowDefinition Height="Auto"/>
+            <!-- Finansal özet kartlar -->
+            <RowDefinition Height="Auto"/>
+            <!-- Ödeme dağılımı -->
+            <RowDefinition Height="*"/>
+            <!-- İşlem tablosu -->
+        </Grid.RowDefinitions>
+
+        <!-- ══════════════════════════════════════════ -->
+        <!--            BAŞLIK + FİLTRE                 -->
+        <!-- ══════════════════════════════════════════ -->
+        <Grid Grid.Row="0" Margin="0,0,0,20">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="*"/>
+                <ColumnDefinition Width="Auto"/>
+            </Grid.ColumnDefinitions>
+
+            <!-- Başlık -->
+            <StackPanel Grid.Column="0" Orientation="Horizontal">
+                <materialDesign:PackIcon Kind="ChartBar"
+                                         Width="28" Height="28"
+                                         Foreground="#1565C0"
+                                         VerticalAlignment="Center"
+                                         Margin="0,0,12,0"/>
+                <TextBlock Text="Raporlar"
+                           FontSize="22" FontWeight="Bold"
+                           Foreground="#1A1A2E"
+                           VerticalAlignment="Center"/>
+            </StackPanel>
+
+            <!-- Filtre + Yenile -->
+            <StackPanel Grid.Column="1" Orientation="Horizontal">
+                <TextBlock Text="Dönem:"
+                           Foreground="#6B7280"
+                           FontSize="13"
+                           VerticalAlignment="Center"
+                           Margin="0,0,8,0"/>
+
+                <ComboBox Style="{StaticResource MaterialDesignOutlinedComboBox}"
+                          materialDesign:HintAssist.Hint="Dönem"
+                          Width="140" Height="40"
+                          Margin="0,0,10,0"
+                          ItemsSource="{Binding FilterOptions}"
+                          SelectedItem="{Binding SelectedFilter}"/>
+
+                <Button Style="{StaticResource MaterialDesignFlatButton}"
+                        Foreground="#6B7280"
+                        Command="{Binding RefreshCommand}"
+                        ToolTip="Yenile">
+                    <materialDesign:PackIcon Kind="Refresh" Width="20" Height="20"/>
+                </Button>
+            </StackPanel>
+        </Grid>
+
+        <!-- ══════════════════════════════════════════ -->
+        <!--           FİNANSAL ÖZET KARTLAR            -->
+        <!-- ══════════════════════════════════════════ -->
+        <UniformGrid Grid.Row="1" Columns="5" Margin="0,0,0,16">
+
+            <!-- Toplam Sipariş -->
+            <materialDesign:Card Margin="0,0,10,0"
+                                 UniformCornerRadius="10"
+                                 materialDesign:ElevationAssist.Elevation="Dp2">
+                <Border Padding="16,14">
+                    <StackPanel>
+                        <StackPanel Orientation="Horizontal" Margin="0,0,0,8">
+                            <Border Background="#EFF6FF" CornerRadius="8"
+                                    Width="36" Height="36" Margin="0,0,10,0">
+                                <materialDesign:PackIcon Kind="Receipt"
+                                                         Foreground="#1565C0"
+                                                         Width="20" Height="20"
+                                                         HorizontalAlignment="Center"
+                                                         VerticalAlignment="Center"/>
+                            </Border>
+                            <TextBlock Text="Sipariş"
+                                       Foreground="#6B7280"
+                                       FontSize="12"
+                                       VerticalAlignment="Center"/>
+                        </StackPanel>
+                        <TextBlock Text="{Binding ToplamSiparisSayisi}"
+                                   FontSize="28" FontWeight="Bold"
+                                   Foreground="#1A1A2E"/>
+                        <TextBlock Text="Toplam Sipariş"
+                                   Foreground="#9CA3AF" FontSize="11"
+                                   Margin="0,2,0,0"/>
+                    </StackPanel>
+                </Border>
+            </materialDesign:Card>
+
+            <!-- Brüt Ciro -->
+            <materialDesign:Card Margin="0,0,10,0"
+                                 UniformCornerRadius="10"
+                                 materialDesign:ElevationAssist.Elevation="Dp2">
+                <Border Padding="16,14">
+                    <StackPanel>
+                        <StackPanel Orientation="Horizontal" Margin="0,0,0,8">
+                            <Border Background="#F0FDF4" CornerRadius="8"
+                                    Width="36" Height="36" Margin="0,0,10,0">
+                                <materialDesign:PackIcon Kind="CashMultiple"
+                                                         Foreground="#16A34A"
+                                                         Width="20" Height="20"
+                                                         HorizontalAlignment="Center"
+                                                         VerticalAlignment="Center"/>
+                            </Border>
+                            <TextBlock Text="Brüt Ciro"
+                                       Foreground="#6B7280"
+                                       FontSize="12"
+                                       VerticalAlignment="Center"/>
+                        </StackPanel>
+                        <TextBlock Text="{Binding BrutCiro, StringFormat='{}{0:N2} ₺'}"
+                                   FontSize="20" FontWeight="Bold"
+                                   Foreground="#16A34A"/>
+                        <TextBlock Text="Vergi dahil toplam"
+                                   Foreground="#9CA3AF" FontSize="11"
+                                   Margin="0,2,0,0"/>
+                    </StackPanel>
+                </Border>
+            </materialDesign:Card>
+
+            <!-- KDV -->
+            <materialDesign:Card Margin="0,0,10,0"
+                                 UniformCornerRadius="10"
+                                 materialDesign:ElevationAssist.Elevation="Dp2">
+                <Border Padding="16,14">
+                    <StackPanel>
+                        <StackPanel Orientation="Horizontal" Margin="0,0,0,8">
+                            <Border Background="#FEF9C3" CornerRadius="8"
+                                    Width="36" Height="36" Margin="0,0,10,0">
+                                <materialDesign:PackIcon Kind="Percent"
+                                                         Foreground="#CA8A04"
+                                                         Width="20" Height="20"
+                                                         HorizontalAlignment="Center"
+                                                         VerticalAlignment="Center"/>
+                            </Border>
+                            <TextBlock Text="KDV (%10)"
+                                       Foreground="#6B7280"
+                                       FontSize="12"
+                                       VerticalAlignment="Center"/>
+                        </StackPanel>
+                        <TextBlock Text="{Binding Kdv, StringFormat='{}{0:N2} ₺'}"
+                                   FontSize="20" FontWeight="Bold"
+                                   Foreground="#CA8A04"/>
+                        <TextBlock Text="Ödenecek vergi"
+                                   Foreground="#9CA3AF" FontSize="11"
+                                   Margin="0,2,0,0"/>
+                    </StackPanel>
+                </Border>
+            </materialDesign:Card>
+
+            <!-- Net Kâr -->
+            <materialDesign:Card Margin="0,0,10,0"
+                                 UniformCornerRadius="10"
+                                 materialDesign:ElevationAssist.Elevation="Dp2">
+                <Border Padding="16,14">
+                    <StackPanel>
+                        <StackPanel Orientation="Horizontal" Margin="0,0,0,8">
+                            <Border Background="#EFF6FF" CornerRadius="8"
+                                    Width="36" Height="36" Margin="0,0,10,0">
+                                <materialDesign:PackIcon Kind="TrendingUp"
+                                                         Foreground="#1565C0"
+                                                         Width="20" Height="20"
+                                                         HorizontalAlignment="Center"
+                                                         VerticalAlignment="Center"/>
+                            </Border>
+                            <TextBlock Text="Net Kâr"
+                                       Foreground="#6B7280"
+                                       FontSize="12"
+                                       VerticalAlignment="Center"/>
+                        </StackPanel>
+                        <TextBlock Text="{Binding NetKar, StringFormat='{}{0:N2} ₺'}"
+                                   FontSize="20" FontWeight="Bold"
+                                   Foreground="#1565C0"/>
+                        <TextBlock Text="KDV sonrası kazanç"
+                                   Foreground="#9CA3AF" FontSize="11"
+                                   Margin="0,2,0,0"/>
+                    </StackPanel>
+                </Border>
+            </materialDesign:Card>
+
+            <!-- Ortalama Sipariş -->
+            <materialDesign:Card UniformCornerRadius="10"
+                                 materialDesign:ElevationAssist.Elevation="Dp2">
+                <Border Padding="16,14">
+                    <StackPanel>
+                        <StackPanel Orientation="Horizontal" Margin="0,0,0,8">
+                            <Border Background="#FDF4FF" CornerRadius="8"
+                                    Width="36" Height="36" Margin="0,0,10,0">
+                                <materialDesign:PackIcon Kind="Calculator"
+                                                         Foreground="#9333EA"
+                                                         Width="20" Height="20"
+                                                         HorizontalAlignment="Center"
+                                                         VerticalAlignment="Center"/>
+                            </Border>
+                            <TextBlock Text="Ortalama"
+                                       Foreground="#6B7280"
+                                       FontSize="12"
+                                       VerticalAlignment="Center"/>
+                        </StackPanel>
+                        <TextBlock Text="{Binding OrtalamaSiparis, StringFormat='{}{0:N2} ₺'}"
+                                   FontSize="20" FontWeight="Bold"
+                                   Foreground="#9333EA"/>
+                        <TextBlock Text="Sipariş başı ort."
+                                   Foreground="#9CA3AF" FontSize="11"
+                                   Margin="0,2,0,0"/>
+                    </StackPanel>
+                </Border>
+            </materialDesign:Card>
+
+        </UniformGrid>
+
+        <!-- ══════════════════════════════════════════ -->
+        <!--           ÖDEME TÜRÜ DAĞILIMI              -->
+        <!-- ══════════════════════════════════════════ -->
+        <materialDesign:Card Grid.Row="2"
+                             Margin="0,0,0,16"
+                             UniformCornerRadius="10"
+                             materialDesign:ElevationAssist.Elevation="Dp1">
+            <Border Padding="16,12">
+                <StackPanel Orientation="Horizontal">
+                    <materialDesign:PackIcon Kind="CreditCardMultiple"
+                                             Width="18" Height="18"
+                                             Foreground="#1565C0"
+                                             VerticalAlignment="Center"
+                                             Margin="0,0,10,0"/>
+                    <TextBlock Text="Ödeme Dağılımı:"
+                               FontWeight="SemiBold"
+                               FontSize="13"
+                               Foreground="#374151"
+                               VerticalAlignment="Center"
+                               Margin="0,0,20,0"/>
+
+                    <!-- Nakit -->
+                    <Border Background="#F0FDF4" CornerRadius="20"
+                            Padding="14,6" Margin="0,0,8,0">
+                        <StackPanel Orientation="Horizontal">
+                            <materialDesign:PackIcon Kind="Cash"
+                                                     Width="14" Height="14"
+                                                     Foreground="#16A34A"
+                                                     VerticalAlignment="Center"
+                                                     Margin="0,0,6,0"/>
+                            <TextBlock Text="Nakit: "
+                                       Foreground="#16A34A" FontSize="12"
+                                       VerticalAlignment="Center"/>
+                            <TextBlock Text="{Binding NakitToplam}"
+                                       Foreground="#16A34A" FontSize="12"
+                                       FontWeight="Bold"
+                                       VerticalAlignment="Center"/>
+                        </StackPanel>
+                    </Border>
+
+                    <!-- Kredi Kartı -->
+                    <Border Background="#EFF6FF" CornerRadius="20"
+                            Padding="14,6" Margin="0,0,8,0">
+                        <StackPanel Orientation="Horizontal">
+                            <materialDesign:PackIcon Kind="CreditCard"
+                                                     Width="14" Height="14"
+                                                     Foreground="#1565C0"
+                                                     VerticalAlignment="Center"
+                                                     Margin="0,0,6,0"/>
+                            <TextBlock Text="Kredi Kartı: "
+                                       Foreground="#1565C0" FontSize="12"
+                                       VerticalAlignment="Center"/>
+                            <TextBlock Text="{Binding KartToplam}"
+                                       Foreground="#1565C0" FontSize="12"
+                                       FontWeight="Bold"
+                                       VerticalAlignment="Center"/>
+                        </StackPanel>
+                    </Border>
+
+                    <!-- Diğer -->
+                    <Border Background="#F5F3FF" CornerRadius="20"
+                            Padding="14,6">
+                        <StackPanel Orientation="Horizontal">
+                            <materialDesign:PackIcon Kind="DotsHorizontal"
+                                                     Width="14" Height="14"
+                                                     Foreground="#7C3AED"
+                                                     VerticalAlignment="Center"
+                                                     Margin="0,0,6,0"/>
+                            <TextBlock Text="Diğer: "
+                                       Foreground="#7C3AED" FontSize="12"
+                                       VerticalAlignment="Center"/>
+                            <TextBlock Text="{Binding DigerToplam}"
+                                       Foreground="#7C3AED" FontSize="12"
+                                       FontWeight="Bold"
+                                       VerticalAlignment="Center"/>
+                        </StackPanel>
+                    </Border>
+                </StackPanel>
+            </Border>
+        </materialDesign:Card>
+
+        <!-- ══════════════════════════════════════════ -->
+        <!--            İŞLEM TABLOSU                   -->
+        <!-- ══════════════════════════════════════════ -->
+        <materialDesign:Card Grid.Row="3"
+                             UniformCornerRadius="10"
+                             materialDesign:ElevationAssist.Elevation="Dp2">
+            <Grid>
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="Auto"/>
+                    <RowDefinition Height="*"/>
+                </Grid.RowDefinitions>
+
+                <!-- Tablo başlık -->
+                <Border Grid.Row="0"
+                        Background="#1C1C1F"
+                        CornerRadius="10,10,0,0"
+                        Padding="20,14">
+                    <StackPanel Orientation="Horizontal">
+                        <materialDesign:PackIcon Kind="TableLarge"
+                                                 Width="18" Height="18"
+                                                 Foreground="White"
+                                                 VerticalAlignment="Center"
+                                                 Margin="0,0,10,0"/>
+                        <TextBlock Text="Sipariş Kayıtları"
+                                   Foreground="White"
+                                   FontSize="14" FontWeight="Bold"
+                                   VerticalAlignment="Center"/>
+                        <Border Background="#1565C0" CornerRadius="12"
+                                Padding="10,3" Margin="12,0,0,0"
+                                VerticalAlignment="Center">
+                            <TextBlock Text="{Binding Raporlar.Count}"
+                                       Foreground="White"
+                                       FontSize="12" FontWeight="Bold"/>
+                        </Border>
+                    </StackPanel>
+                </Border>
+
+                <!-- DataGrid -->
+                <DataGrid Grid.Row="1"
+                          ItemsSource="{Binding Raporlar}"
+                          AutoGenerateColumns="False"
+                          IsReadOnly="True"
+                          CanUserAddRows="False"
+                          materialDesign:DataGridAssist.ColumnHeaderPadding="14 10 14 10"
+                          Style="{StaticResource MaterialDesignDataGrid}"
+                          RowStyle="{StaticResource MaterialDesignDataGridRow}"
+                          ColumnHeaderStyle="{StaticResource MaterialDesignDataGridColumnHeader}">
+
+                    <DataGrid.Columns>
+
+                        <DataGridTextColumn Header="Masa"
+                                            Binding="{Binding MasaAdi}"
+                                            Width="100"/>
+
+                        <DataGridTextColumn Header="Kasiyer"
+                                            Binding="{Binding KullaniciAdSoyad}"
+                                            Width="*"/>
+
+                        <DataGridTemplateColumn Header="Ödeme" Width="120">
+                            <DataGridTemplateColumn.CellTemplate>
+                                <DataTemplate>
+                                    <Border CornerRadius="10" Padding="10,4"
+                                            HorizontalAlignment="Left" Margin="4,2">
+                                        <Border.Style>
+                                            <Style TargetType="Border">
+                                                <Setter Property="Background" Value="#F0FDF4"/>
+                                                <Style.Triggers>
+                                                    <DataTrigger Binding="{Binding OdemeTuru}" Value="Kredi Kartı">
+                                                        <Setter Property="Background" Value="#EFF6FF"/>
+                                                    </DataTrigger>
+                                                    <DataTrigger Binding="{Binding OdemeTuru}" Value="Yemek Çeki">
+                                                        <Setter Property="Background" Value="#FFF7ED"/>
+                                                    </DataTrigger>
+                                                    <DataTrigger Binding="{Binding OdemeTuru}" Value="Online">
+                                                        <Setter Property="Background" Value="#F5F3FF"/>
+                                                    </DataTrigger>
+                                                </Style.Triggers>
+                                            </Style>
+                                        </Border.Style>
+                                        <TextBlock Text="{Binding OdemeTuru}"
+                                                   FontSize="12" FontWeight="Medium">
+                                            <TextBlock.Style>
+                                                <Style TargetType="TextBlock">
+                                                    <Setter Property="Foreground" Value="#16A34A"/>
+                                                    <Style.Triggers>
+                                                        <DataTrigger Binding="{Binding OdemeTuru}" Value="Kredi Kartı">
+                                                            <Setter Property="Foreground" Value="#1565C0"/>
+                                                        </DataTrigger>
+                                                        <DataTrigger Binding="{Binding OdemeTuru}" Value="Yemek Çeki">
+                                                            <Setter Property="Foreground" Value="#EA580C"/>
+                                                        </DataTrigger>
+                                                        <DataTrigger Binding="{Binding OdemeTuru}" Value="Online">
+                                                            <Setter Property="Foreground" Value="#7C3AED"/>
+                                                        </DataTrigger>
+                                                    </Style.Triggers>
+                                                </Style>
+                                            </TextBlock.Style>
+                                        </TextBlock>
+                                    </Border>
+                                </DataTemplate>
+                            </DataGridTemplateColumn.CellTemplate>
+                        </DataGridTemplateColumn>
+
+                        <DataGridTextColumn Header="Açılış"
+                                            Binding="{Binding AcilisTarihi,
+                                                StringFormat='dd.MM.yy HH:mm'}"
+                                            Width="130"/>
+
+                        <DataGridTextColumn Header="Kapanış"
+                                            Binding="{Binding KapanisTarihi,
+                                                StringFormat='dd.MM.yy HH:mm'}"
+                                            Width="130"/>
+
+                        <DataGridTextColumn Header="Süre"
+                                            Binding="{Binding Sure}"
+                                            Width="70"/>
+
+                        <DataGridTextColumn Header="Brüt (₺)"
+                                            Binding="{Binding BrutTutar,
+                                                StringFormat='{}{0:N2}'}"
+                                            Width="100"/>
+
+                        <DataGridTextColumn Header="KDV (₺)"
+                                            Binding="{Binding Kdv,
+                                                StringFormat='{}{0:N2}'}"
+                                            Width="90"/>
+
+                        <DataGridTextColumn Header="Net (₺)"
+                                            Binding="{Binding NetTutar,
+                                                StringFormat='{}{0:N2}'}"
+                                            Width="100"/>
+
+                    </DataGrid.Columns>
+                </DataGrid>
+            </Grid>
+        </materialDesign:Card>
+
+    </Grid>
+</UserControl>

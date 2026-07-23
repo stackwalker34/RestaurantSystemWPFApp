@@ -1,0 +1,389 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\yunus\\Desktop\\Masa\u00FCst\u00FC\\Mission_Mezuniyet\\G\u00F6rsel 3\\YunusMustafaToy.RestoranApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{77C3FABA-3806-43C4-B3C4-B420C9ABA7A2}|RestoranApp.DataAccessLayer\\RestoranApp.DataAccessLayer.csproj|c:\\users\\yunus\\desktop\\masa\u00FCst\u00FC\\mission_mezuniyet\\g\u00F6rsel 3\\yunusmustafatoy.restoranapp\\restoranapp.dataaccesslayer\\context\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{77C3FABA-3806-43C4-B3C4-B420C9ABA7A2}|RestoranApp.DataAccessLayer\\RestoranApp.DataAccessLayer.csproj|solutionrelative:restoranapp.dataaccesslayer\\context\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4EB2A67E-D29C-4CB9-B491-D96544A4A1C5}|RestoranApp.EntityLayer\\RestoranApp.EntityLayer.csproj|c:\\users\\yunus\\desktop\\masa\u00FCst\u00FC\\mission_mezuniyet\\g\u00F6rsel 3\\yunusmustafatoy.restoranapp\\restoranapp.entitylayer\\entities\\urun.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4EB2A67E-D29C-4CB9-B491-D96544A4A1C5}|RestoranApp.EntityLayer\\RestoranApp.EntityLayer.csproj|solutionrelative:restoranapp.entitylayer\\entities\\urun.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4EB2A67E-D29C-4CB9-B491-D96544A4A1C5}|RestoranApp.EntityLayer\\RestoranApp.EntityLayer.csproj|c:\\users\\yunus\\desktop\\masa\u00FCst\u00FC\\mission_mezuniyet\\g\u00F6rsel 3\\yunusmustafatoy.restoranapp\\restoranapp.entitylayer\\entities\\kullanici.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4EB2A67E-D29C-4CB9-B491-D96544A4A1C5}|RestoranApp.EntityLayer\\RestoranApp.EntityLayer.csproj|solutionrelative:restoranapp.entitylayer\\entities\\kullanici.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4EB2A67E-D29C-4CB9-B491-D96544A4A1C5}|RestoranApp.EntityLayer\\RestoranApp.EntityLayer.csproj|c:\\users\\yunus\\desktop\\masa\u00FCst\u00FC\\mission_mezuniyet\\g\u00F6rsel 3\\yunusmustafatoy.restoranapp\\restoranapp.entitylayer\\entities\\kategori.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4EB2A67E-D29C-4CB9-B491-D96544A4A1C5}|RestoranApp.EntityLayer\\RestoranApp.EntityLayer.csproj|solutionrelative:restoranapp.entitylayer\\entities\\kategori.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4EB2A67E-D29C-4CB9-B491-D96544A4A1C5}|RestoranApp.EntityLayer\\RestoranApp.EntityLayer.csproj|c:\\users\\yunus\\desktop\\masa\u00FCst\u00FC\\mission_mezuniyet\\g\u00F6rsel 3\\yunusmustafatoy.restoranapp\\restoranapp.entitylayer\\entities\\bolum.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4EB2A67E-D29C-4CB9-B491-D96544A4A1C5}|RestoranApp.EntityLayer\\RestoranApp.EntityLayer.csproj|solutionrelative:restoranapp.entitylayer\\entities\\bolum.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4EB2A67E-D29C-4CB9-B491-D96544A4A1C5}|RestoranApp.EntityLayer\\RestoranApp.EntityLayer.csproj|c:\\users\\yunus\\desktop\\masa\u00FCst\u00FC\\mission_mezuniyet\\g\u00F6rsel 3\\yunusmustafatoy.restoranapp\\restoranapp.entitylayer\\entities\\adisyondetay.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4EB2A67E-D29C-4CB9-B491-D96544A4A1C5}|RestoranApp.EntityLayer\\RestoranApp.EntityLayer.csproj|solutionrelative:restoranapp.entitylayer\\entities\\adisyondetay.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4EB2A67E-D29C-4CB9-B491-D96544A4A1C5}|RestoranApp.EntityLayer\\RestoranApp.EntityLayer.csproj|c:\\users\\yunus\\desktop\\masa\u00FCst\u00FC\\mission_mezuniyet\\g\u00F6rsel 3\\yunusmustafatoy.restoranapp\\restoranapp.entitylayer\\entities\\adisyon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4EB2A67E-D29C-4CB9-B491-D96544A4A1C5}|RestoranApp.EntityLayer\\RestoranApp.EntityLayer.csproj|solutionrelative:restoranapp.entitylayer\\entities\\adisyon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{310B7F9D-8E7F-42F2-B12A-67A2A2798A50}|RestoranApp.Wpf\\RestoranApp.Wpf.csproj|c:\\users\\yunus\\desktop\\masa\u00FCst\u00FC\\mission_mezuniyet\\g\u00F6rsel 3\\yunusmustafatoy.restoranapp\\restoranapp.wpf\\views\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{310B7F9D-8E7F-42F2-B12A-67A2A2798A50}|RestoranApp.Wpf\\RestoranApp.Wpf.csproj|solutionrelative:restoranapp.wpf\\views\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4EB2A67E-D29C-4CB9-B491-D96544A4A1C5}|RestoranApp.EntityLayer\\RestoranApp.EntityLayer.csproj|c:\\users\\yunus\\desktop\\masa\u00FCst\u00FC\\mission_mezuniyet\\g\u00F6rsel 3\\yunusmustafatoy.restoranapp\\restoranapp.entitylayer\\entities\\masa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4EB2A67E-D29C-4CB9-B491-D96544A4A1C5}|RestoranApp.EntityLayer\\RestoranApp.EntityLayer.csproj|solutionrelative:restoranapp.entitylayer\\entities\\masa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4EB2A67E-D29C-4CB9-B491-D96544A4A1C5}|RestoranApp.EntityLayer\\RestoranApp.EntityLayer.csproj|c:\\users\\yunus\\desktop\\masa\u00FCst\u00FC\\mission_mezuniyet\\g\u00F6rsel 3\\yunusmustafatoy.restoranapp\\restoranapp.entitylayer\\base\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4EB2A67E-D29C-4CB9-B491-D96544A4A1C5}|RestoranApp.EntityLayer\\RestoranApp.EntityLayer.csproj|solutionrelative:restoranapp.entitylayer\\base\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{77C3FABA-3806-43C4-B3C4-B420C9ABA7A2}|RestoranApp.DataAccessLayer\\RestoranApp.DataAccessLayer.csproj|c:\\users\\yunus\\desktop\\masa\u00FCst\u00FC\\mission_mezuniyet\\g\u00F6rsel 3\\yunusmustafatoy.restoranapp\\restoranapp.dataaccesslayer\\repositories\\abstract\\iurunrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{77C3FABA-3806-43C4-B3C4-B420C9ABA7A2}|RestoranApp.DataAccessLayer\\RestoranApp.DataAccessLayer.csproj|solutionrelative:restoranapp.dataaccesslayer\\repositories\\abstract\\iurunrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{77C3FABA-3806-43C4-B3C4-B420C9ABA7A2}|RestoranApp.DataAccessLayer\\RestoranApp.DataAccessLayer.csproj|c:\\users\\yunus\\desktop\\masa\u00FCst\u00FC\\mission_mezuniyet\\g\u00F6rsel 3\\yunusmustafatoy.restoranapp\\restoranapp.dataaccesslayer\\migrations\\20260519130903_mig5.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{77C3FABA-3806-43C4-B3C4-B420C9ABA7A2}|RestoranApp.DataAccessLayer\\RestoranApp.DataAccessLayer.csproj|solutionrelative:restoranapp.dataaccesslayer\\migrations\\20260519130903_mig5.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{77C3FABA-3806-43C4-B3C4-B420C9ABA7A2}|RestoranApp.DataAccessLayer\\RestoranApp.DataAccessLayer.csproj|c:\\users\\yunus\\desktop\\masa\u00FCst\u00FC\\mission_mezuniyet\\g\u00F6rsel 3\\yunusmustafatoy.restoranapp\\restoranapp.dataaccesslayer\\migrations\\20260519155746_mig6.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{77C3FABA-3806-43C4-B3C4-B420C9ABA7A2}|RestoranApp.DataAccessLayer\\RestoranApp.DataAccessLayer.csproj|solutionrelative:restoranapp.dataaccesslayer\\migrations\\20260519155746_mig6.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{56C1C9AA-BEF7-47E8-A32E-8148A26F2F34}|RestoranApp.BusinessLayer\\RestoranApp.BusinessLayer.csproj|c:\\users\\yunus\\desktop\\masa\u00FCst\u00FC\\mission_mezuniyet\\g\u00F6rsel 3\\yunusmustafatoy.restoranapp\\restoranapp.businesslayer\\concrete\\masamanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{56C1C9AA-BEF7-47E8-A32E-8148A26F2F34}|RestoranApp.BusinessLayer\\RestoranApp.BusinessLayer.csproj|solutionrelative:restoranapp.businesslayer\\concrete\\masamanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{77C3FABA-3806-43C4-B3C4-B420C9ABA7A2}|RestoranApp.DataAccessLayer\\RestoranApp.DataAccessLayer.csproj|c:\\users\\yunus\\desktop\\masa\u00FCst\u00FC\\mission_mezuniyet\\g\u00F6rsel 3\\yunusmustafatoy.restoranapp\\restoranapp.dataaccesslayer\\exceptions\\dogrulamaexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{77C3FABA-3806-43C4-B3C4-B420C9ABA7A2}|RestoranApp.DataAccessLayer\\RestoranApp.DataAccessLayer.csproj|solutionrelative:restoranapp.dataaccesslayer\\exceptions\\dogrulamaexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{77C3FABA-3806-43C4-B3C4-B420C9ABA7A2}|RestoranApp.DataAccessLayer\\RestoranApp.DataAccessLayer.csproj|c:\\users\\yunus\\desktop\\masa\u00FCst\u00FC\\mission_mezuniyet\\g\u00F6rsel 3\\yunusmustafatoy.restoranapp\\restoranapp.dataaccesslayer\\exceptions\\kayitbulunamadiexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{77C3FABA-3806-43C4-B3C4-B420C9ABA7A2}|RestoranApp.DataAccessLayer\\RestoranApp.DataAccessLayer.csproj|solutionrelative:restoranapp.dataaccesslayer\\exceptions\\kayitbulunamadiexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{77C3FABA-3806-43C4-B3C4-B420C9ABA7A2}|RestoranApp.DataAccessLayer\\RestoranApp.DataAccessLayer.csproj|c:\\users\\yunus\\desktop\\masa\u00FCst\u00FC\\mission_mezuniyet\\g\u00F6rsel 3\\yunusmustafatoy.restoranapp\\restoranapp.dataaccesslayer\\exceptions\\stokexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{77C3FABA-3806-43C4-B3C4-B420C9ABA7A2}|RestoranApp.DataAccessLayer\\RestoranApp.DataAccessLayer.csproj|solutionrelative:restoranapp.dataaccesslayer\\exceptions\\stokexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{310B7F9D-8E7F-42F2-B12A-67A2A2798A50}|RestoranApp.Wpf\\RestoranApp.Wpf.csproj|c:\\users\\yunus\\desktop\\masa\u00FCst\u00FC\\mission_mezuniyet\\g\u00F6rsel 3\\yunusmustafatoy.restoranapp\\restoranapp.wpf\\viewmodels\\masaviewmodels\\masalistviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{310B7F9D-8E7F-42F2-B12A-67A2A2798A50}|RestoranApp.Wpf\\RestoranApp.Wpf.csproj|solutionrelative:restoranapp.wpf\\viewmodels\\masaviewmodels\\masalistviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{310B7F9D-8E7F-42F2-B12A-67A2A2798A50}|RestoranApp.Wpf\\RestoranApp.Wpf.csproj|c:\\users\\yunus\\desktop\\masa\u00FCst\u00FC\\mission_mezuniyet\\g\u00F6rsel 3\\yunusmustafatoy.restoranapp\\restoranapp.wpf\\viewmodels\\urunviewmodels\\urunlistviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{310B7F9D-8E7F-42F2-B12A-67A2A2798A50}|RestoranApp.Wpf\\RestoranApp.Wpf.csproj|solutionrelative:restoranapp.wpf\\viewmodels\\urunviewmodels\\urunlistviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{310B7F9D-8E7F-42F2-B12A-67A2A2798A50}|RestoranApp.Wpf\\RestoranApp.Wpf.csproj|c:\\users\\yunus\\desktop\\masa\u00FCst\u00FC\\mission_mezuniyet\\g\u00F6rsel 3\\yunusmustafatoy.restoranapp\\restoranapp.wpf\\viewmodels\\mainviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{310B7F9D-8E7F-42F2-B12A-67A2A2798A50}|RestoranApp.Wpf\\RestoranApp.Wpf.csproj|solutionrelative:restoranapp.wpf\\viewmodels\\mainviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{310B7F9D-8E7F-42F2-B12A-67A2A2798A50}|RestoranApp.Wpf\\RestoranApp.Wpf.csproj|c:\\users\\yunus\\desktop\\masa\u00FCst\u00FC\\mission_mezuniyet\\g\u00F6rsel 3\\yunusmustafatoy.restoranapp\\restoranapp.wpf\\views\\masaviews\\masalistview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{310B7F9D-8E7F-42F2-B12A-67A2A2798A50}|RestoranApp.Wpf\\RestoranApp.Wpf.csproj|solutionrelative:restoranapp.wpf\\views\\masaviews\\masalistview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{310B7F9D-8E7F-42F2-B12A-67A2A2798A50}|RestoranApp.Wpf\\RestoranApp.Wpf.csproj|c:\\users\\yunus\\desktop\\masa\u00FCst\u00FC\\mission_mezuniyet\\g\u00F6rsel 3\\yunusmustafatoy.restoranapp\\restoranapp.wpf\\helpers\\exceptionhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{310B7F9D-8E7F-42F2-B12A-67A2A2798A50}|RestoranApp.Wpf\\RestoranApp.Wpf.csproj|solutionrelative:restoranapp.wpf\\helpers\\exceptionhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\yunus\\Desktop\\Masa\u00FCst\u00FC\\Mission_Mezuniyet\\G\u00F6rsel 3\\YunusMustafaToy.RestoranApp\\RestoranApp.DataAccessLayer\\Context\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "RestoranApp.DataAccessLayer\\Context\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\yunus\\Desktop\\Masa\u00FCst\u00FC\\Mission_Mezuniyet\\G\u00F6rsel 3\\YunusMustafaToy.RestoranApp\\RestoranApp.DataAccessLayer\\Context\\AppDbContext.cs",
+              "RelativeToolTip": "RestoranApp.DataAccessLayer\\Context\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-11T22:10:52.6Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\yunus\\Desktop\\Masa\u00FCst\u00FC\\Mission_Mezuniyet\\G\u00F6rsel 3\\YunusMustafaToy.RestoranApp\\RestoranApp.Wpf\\Views\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "RestoranApp.Wpf\\Views\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\yunus\\Desktop\\Masa\u00FCst\u00FC\\Mission_Mezuniyet\\G\u00F6rsel 3\\YunusMustafaToy.RestoranApp\\RestoranApp.Wpf\\Views\\MainWindow.xaml",
+              "RelativeToolTip": "RestoranApp.Wpf\\Views\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-06-11T21:50:38.167Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Bolum.cs",
+              "DocumentMoniker": "C:\\Users\\yunus\\Desktop\\Masa\u00FCst\u00FC\\Mission_Mezuniyet\\G\u00F6rsel 3\\YunusMustafaToy.RestoranApp\\RestoranApp.EntityLayer\\Entities\\Bolum.cs",
+              "RelativeDocumentMoniker": "RestoranApp.EntityLayer\\Entities\\Bolum.cs",
+              "ToolTip": "C:\\Users\\yunus\\Desktop\\Masa\u00FCst\u00FC\\Mission_Mezuniyet\\G\u00F6rsel 3\\YunusMustafaToy.RestoranApp\\RestoranApp.EntityLayer\\Entities\\Bolum.cs",
+              "RelativeToolTip": "RestoranApp.EntityLayer\\Entities\\Bolum.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-11T21:50:13.831Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "DogrulamaException.cs",
+              "DocumentMoniker": "C:\\Users\\yunus\\Desktop\\Masa\u00FCst\u00FC\\Mission_Mezuniyet\\G\u00F6rsel 3\\YunusMustafaToy.RestoranApp\\RestoranApp.DataAccessLayer\\Exceptions\\DogrulamaException.cs",
+              "RelativeDocumentMoniker": "RestoranApp.DataAccessLayer\\Exceptions\\DogrulamaException.cs",
+              "ToolTip": "C:\\Users\\yunus\\Desktop\\Masa\u00FCst\u00FC\\Mission_Mezuniyet\\G\u00F6rsel 3\\YunusMustafaToy.RestoranApp\\RestoranApp.DataAccessLayer\\Exceptions\\DogrulamaException.cs",
+              "RelativeToolTip": "RestoranApp.DataAccessLayer\\Exceptions\\DogrulamaException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-30T23:16:56.313Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "KayitBulunamadiException.cs",
+              "DocumentMoniker": "C:\\Users\\yunus\\Desktop\\Masa\u00FCst\u00FC\\Mission_Mezuniyet\\G\u00F6rsel 3\\YunusMustafaToy.RestoranApp\\RestoranApp.DataAccessLayer\\Exceptions\\KayitBulunamadiException.cs",
+              "RelativeDocumentMoniker": "RestoranApp.DataAccessLayer\\Exceptions\\KayitBulunamadiException.cs",
+              "ToolTip": "C:\\Users\\yunus\\Desktop\\Masa\u00FCst\u00FC\\Mission_Mezuniyet\\G\u00F6rsel 3\\YunusMustafaToy.RestoranApp\\RestoranApp.DataAccessLayer\\Exceptions\\KayitBulunamadiException.cs",
+              "RelativeToolTip": "RestoranApp.DataAccessLayer\\Exceptions\\KayitBulunamadiException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-30T23:16:55.593Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Adisyon.cs",
+              "DocumentMoniker": "C:\\Users\\yunus\\Desktop\\Masa\u00FCst\u00FC\\Mission_Mezuniyet\\G\u00F6rsel 3\\YunusMustafaToy.RestoranApp\\RestoranApp.EntityLayer\\Entities\\Adisyon.cs",
+              "RelativeDocumentMoniker": "RestoranApp.EntityLayer\\Entities\\Adisyon.cs",
+              "ToolTip": "C:\\Users\\yunus\\Desktop\\Masa\u00FCst\u00FC\\Mission_Mezuniyet\\G\u00F6rsel 3\\YunusMustafaToy.RestoranApp\\RestoranApp.EntityLayer\\Entities\\Adisyon.cs",
+              "RelativeToolTip": "RestoranApp.EntityLayer\\Entities\\Adisyon.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA4AAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-20T10:13:25.355Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Kullanici.cs",
+              "DocumentMoniker": "C:\\Users\\yunus\\Desktop\\Masa\u00FCst\u00FC\\Mission_Mezuniyet\\G\u00F6rsel 3\\YunusMustafaToy.RestoranApp\\RestoranApp.EntityLayer\\Entities\\Kullanici.cs",
+              "RelativeDocumentMoniker": "RestoranApp.EntityLayer\\Entities\\Kullanici.cs",
+              "ToolTip": "C:\\Users\\yunus\\Desktop\\Masa\u00FCst\u00FC\\Mission_Mezuniyet\\G\u00F6rsel 3\\YunusMustafaToy.RestoranApp\\RestoranApp.EntityLayer\\Entities\\Kullanici.cs",
+              "RelativeToolTip": "RestoranApp.EntityLayer\\Entities\\Kullanici.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-20T10:13:40.258Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AdisyonDetay.cs",
+              "DocumentMoniker": "C:\\Users\\yunus\\Desktop\\Masa\u00FCst\u00FC\\Mission_Mezuniyet\\G\u00F6rsel 3\\YunusMustafaToy.RestoranApp\\RestoranApp.EntityLayer\\Entities\\AdisyonDetay.cs",
+              "RelativeDocumentMoniker": "RestoranApp.EntityLayer\\Entities\\AdisyonDetay.cs",
+              "ToolTip": "C:\\Users\\yunus\\Desktop\\Masa\u00FCst\u00FC\\Mission_Mezuniyet\\G\u00F6rsel 3\\YunusMustafaToy.RestoranApp\\RestoranApp.EntityLayer\\Entities\\AdisyonDetay.cs",
+              "RelativeToolTip": "RestoranApp.EntityLayer\\Entities\\AdisyonDetay.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-20T10:13:34.829Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Kategori.cs",
+              "DocumentMoniker": "C:\\Users\\yunus\\Desktop\\Masa\u00FCst\u00FC\\Mission_Mezuniyet\\G\u00F6rsel 3\\YunusMustafaToy.RestoranApp\\RestoranApp.EntityLayer\\Entities\\Kategori.cs",
+              "RelativeDocumentMoniker": "RestoranApp.EntityLayer\\Entities\\Kategori.cs",
+              "ToolTip": "C:\\Users\\yunus\\Desktop\\Masa\u00FCst\u00FC\\Mission_Mezuniyet\\G\u00F6rsel 3\\YunusMustafaToy.RestoranApp\\RestoranApp.EntityLayer\\Entities\\Kategori.cs",
+              "RelativeToolTip": "RestoranApp.EntityLayer\\Entities\\Kategori.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-11T21:50:14.891Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Urun.cs",
+              "DocumentMoniker": "C:\\Users\\yunus\\Desktop\\Masa\u00FCst\u00FC\\Mission_Mezuniyet\\G\u00F6rsel 3\\YunusMustafaToy.RestoranApp\\RestoranApp.EntityLayer\\Entities\\Urun.cs",
+              "RelativeDocumentMoniker": "RestoranApp.EntityLayer\\Entities\\Urun.cs",
+              "ToolTip": "C:\\Users\\yunus\\Desktop\\Masa\u00FCst\u00FC\\Mission_Mezuniyet\\G\u00F6rsel 3\\YunusMustafaToy.RestoranApp\\RestoranApp.EntityLayer\\Entities\\Urun.cs",
+              "RelativeToolTip": "RestoranApp.EntityLayer\\Entities\\Urun.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-11T21:50:19.314Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "MasaManager.cs",
+              "DocumentMoniker": "C:\\Users\\yunus\\Desktop\\Masa\u00FCst\u00FC\\Mission_Mezuniyet\\G\u00F6rsel 3\\YunusMustafaToy.RestoranApp\\RestoranApp.BusinessLayer\\Concrete\\MasaManager.cs",
+              "RelativeDocumentMoniker": "RestoranApp.BusinessLayer\\Concrete\\MasaManager.cs",
+              "ToolTip": "C:\\Users\\yunus\\Desktop\\Masa\u00FCst\u00FC\\Mission_Mezuniyet\\G\u00F6rsel 3\\YunusMustafaToy.RestoranApp\\RestoranApp.BusinessLayer\\Concrete\\MasaManager.cs",
+              "RelativeToolTip": "RestoranApp.BusinessLayer\\Concrete\\MasaManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-30T23:16:58.843Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "IUrunRepository.cs",
+              "DocumentMoniker": "C:\\Users\\yunus\\Desktop\\Masa\u00FCst\u00FC\\Mission_Mezuniyet\\G\u00F6rsel 3\\YunusMustafaToy.RestoranApp\\RestoranApp.DataAccessLayer\\Repositories\\Abstract\\IUrunRepository.cs",
+              "RelativeDocumentMoniker": "RestoranApp.DataAccessLayer\\Repositories\\Abstract\\IUrunRepository.cs",
+              "ToolTip": "C:\\Users\\yunus\\Desktop\\Masa\u00FCst\u00FC\\Mission_Mezuniyet\\G\u00F6rsel 3\\YunusMustafaToy.RestoranApp\\RestoranApp.DataAccessLayer\\Repositories\\Abstract\\IUrunRepository.cs",
+              "RelativeToolTip": "RestoranApp.DataAccessLayer\\Repositories\\Abstract\\IUrunRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-30T23:17:14.563Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Masa.cs",
+              "DocumentMoniker": "C:\\Users\\yunus\\Desktop\\Masa\u00FCst\u00FC\\Mission_Mezuniyet\\G\u00F6rsel 3\\YunusMustafaToy.RestoranApp\\RestoranApp.EntityLayer\\Entities\\Masa.cs",
+              "RelativeDocumentMoniker": "RestoranApp.EntityLayer\\Entities\\Masa.cs",
+              "ToolTip": "C:\\Users\\yunus\\Desktop\\Masa\u00FCst\u00FC\\Mission_Mezuniyet\\G\u00F6rsel 3\\YunusMustafaToy.RestoranApp\\RestoranApp.EntityLayer\\Entities\\Masa.cs",
+              "RelativeToolTip": "RestoranApp.EntityLayer\\Entities\\Masa.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-11T21:50:17.853Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "StokException.cs",
+              "DocumentMoniker": "C:\\Users\\yunus\\Desktop\\Masa\u00FCst\u00FC\\Mission_Mezuniyet\\G\u00F6rsel 3\\YunusMustafaToy.RestoranApp\\RestoranApp.DataAccessLayer\\Exceptions\\StokException.cs",
+              "RelativeDocumentMoniker": "RestoranApp.DataAccessLayer\\Exceptions\\StokException.cs",
+              "ToolTip": "C:\\Users\\yunus\\Desktop\\Masa\u00FCst\u00FC\\Mission_Mezuniyet\\G\u00F6rsel 3\\YunusMustafaToy.RestoranApp\\RestoranApp.DataAccessLayer\\Exceptions\\StokException.cs",
+              "RelativeToolTip": "RestoranApp.DataAccessLayer\\Exceptions\\StokException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-30T23:16:54.43Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "BaseEntity.cs",
+              "DocumentMoniker": "C:\\Users\\yunus\\Desktop\\Masa\u00FCst\u00FC\\Mission_Mezuniyet\\G\u00F6rsel 3\\YunusMustafaToy.RestoranApp\\RestoranApp.EntityLayer\\Base\\BaseEntity.cs",
+              "RelativeDocumentMoniker": "RestoranApp.EntityLayer\\Base\\BaseEntity.cs",
+              "ToolTip": "C:\\Users\\yunus\\Desktop\\Masa\u00FCst\u00FC\\Mission_Mezuniyet\\G\u00F6rsel 3\\YunusMustafaToy.RestoranApp\\RestoranApp.EntityLayer\\Base\\BaseEntity.cs",
+              "RelativeToolTip": "RestoranApp.EntityLayer\\Base\\BaseEntity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-20T10:13:22.664Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "20260519155746_Mig6.cs",
+              "DocumentMoniker": "C:\\Users\\yunus\\Desktop\\Masa\u00FCst\u00FC\\Mission_Mezuniyet\\G\u00F6rsel 3\\YunusMustafaToy.RestoranApp\\RestoranApp.DataAccessLayer\\Migrations\\20260519155746_Mig6.cs",
+              "RelativeDocumentMoniker": "RestoranApp.DataAccessLayer\\Migrations\\20260519155746_Mig6.cs",
+              "ToolTip": "C:\\Users\\yunus\\Desktop\\Masa\u00FCst\u00FC\\Mission_Mezuniyet\\G\u00F6rsel 3\\YunusMustafaToy.RestoranApp\\RestoranApp.DataAccessLayer\\Migrations\\20260519155746_Mig6.cs",
+              "RelativeToolTip": "RestoranApp.DataAccessLayer\\Migrations\\20260519155746_Mig6.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-30T23:17:10.591Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "20260519130903_mig5.cs",
+              "DocumentMoniker": "C:\\Users\\yunus\\Desktop\\Masa\u00FCst\u00FC\\Mission_Mezuniyet\\G\u00F6rsel 3\\YunusMustafaToy.RestoranApp\\RestoranApp.DataAccessLayer\\Migrations\\20260519130903_mig5.cs",
+              "RelativeDocumentMoniker": "RestoranApp.DataAccessLayer\\Migrations\\20260519130903_mig5.cs",
+              "ToolTip": "C:\\Users\\yunus\\Desktop\\Masa\u00FCst\u00FC\\Mission_Mezuniyet\\G\u00F6rsel 3\\YunusMustafaToy.RestoranApp\\RestoranApp.DataAccessLayer\\Migrations\\20260519130903_mig5.cs",
+              "RelativeToolTip": "RestoranApp.DataAccessLayer\\Migrations\\20260519130903_mig5.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-30T23:17:11.489Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "UrunListViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\yunus\\Desktop\\Masa\u00FCst\u00FC\\Mission_Mezuniyet\\G\u00F6rsel 3\\YunusMustafaToy.RestoranApp\\RestoranApp.Wpf\\ViewModels\\UrunViewModels\\UrunListViewModel.cs",
+              "RelativeDocumentMoniker": "RestoranApp.Wpf\\ViewModels\\UrunViewModels\\UrunListViewModel.cs",
+              "ToolTip": "C:\\Users\\yunus\\Desktop\\Masa\u00FCst\u00FC\\Mission_Mezuniyet\\G\u00F6rsel 3\\YunusMustafaToy.RestoranApp\\RestoranApp.Wpf\\ViewModels\\UrunViewModels\\UrunListViewModel.cs",
+              "RelativeToolTip": "RestoranApp.Wpf\\ViewModels\\UrunViewModels\\UrunListViewModel.cs",
+              "ViewState": "AgIAAHsAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-20T10:10:24.249Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "MainViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\yunus\\Desktop\\Masa\u00FCst\u00FC\\Mission_Mezuniyet\\G\u00F6rsel 3\\YunusMustafaToy.RestoranApp\\RestoranApp.Wpf\\ViewModels\\MainViewModel.cs",
+              "RelativeDocumentMoniker": "RestoranApp.Wpf\\ViewModels\\MainViewModel.cs",
+              "ToolTip": "C:\\Users\\yunus\\Desktop\\Masa\u00FCst\u00FC\\Mission_Mezuniyet\\G\u00F6rsel 3\\YunusMustafaToy.RestoranApp\\RestoranApp.Wpf\\ViewModels\\MainViewModel.cs",
+              "RelativeToolTip": "RestoranApp.Wpf\\ViewModels\\MainViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-20T10:10:23.026Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "MasaListViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\yunus\\Desktop\\Masa\u00FCst\u00FC\\Mission_Mezuniyet\\G\u00F6rsel 3\\YunusMustafaToy.RestoranApp\\RestoranApp.Wpf\\ViewModels\\MasaViewModels\\MasaListViewModel.cs",
+              "RelativeDocumentMoniker": "RestoranApp.Wpf\\ViewModels\\MasaViewModels\\MasaListViewModel.cs",
+              "ToolTip": "C:\\Users\\yunus\\Desktop\\Masa\u00FCst\u00FC\\Mission_Mezuniyet\\G\u00F6rsel 3\\YunusMustafaToy.RestoranApp\\RestoranApp.Wpf\\ViewModels\\MasaViewModels\\MasaListViewModel.cs",
+              "RelativeToolTip": "RestoranApp.Wpf\\ViewModels\\MasaViewModels\\MasaListViewModel.cs",
+              "ViewState": "AgIAALEAAAAAAAAAAAAAAFoAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-20T09:30:15.291Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "MasaListView.xaml",
+              "DocumentMoniker": "C:\\Users\\yunus\\Desktop\\Masa\u00FCst\u00FC\\Mission_Mezuniyet\\G\u00F6rsel 3\\YunusMustafaToy.RestoranApp\\RestoranApp.Wpf\\Views\\MasaViews\\MasaListView.xaml",
+              "RelativeDocumentMoniker": "RestoranApp.Wpf\\Views\\MasaViews\\MasaListView.xaml",
+              "ToolTip": "C:\\Users\\yunus\\Desktop\\Masa\u00FCst\u00FC\\Mission_Mezuniyet\\G\u00F6rsel 3\\YunusMustafaToy.RestoranApp\\RestoranApp.Wpf\\Views\\MasaViews\\MasaListView.xaml",
+              "RelativeToolTip": "RestoranApp.Wpf\\Views\\MasaViews\\MasaListView.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-20T09:29:11.246Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "ExceptionHandler.cs",
+              "DocumentMoniker": "C:\\Users\\yunus\\Desktop\\Masa\u00FCst\u00FC\\Mission_Mezuniyet\\G\u00F6rsel 3\\YunusMustafaToy.RestoranApp\\RestoranApp.Wpf\\Helpers\\ExceptionHandler.cs",
+              "RelativeDocumentMoniker": "RestoranApp.Wpf\\Helpers\\ExceptionHandler.cs",
+              "ToolTip": "C:\\Users\\yunus\\Desktop\\Masa\u00FCst\u00FC\\Mission_Mezuniyet\\G\u00F6rsel 3\\YunusMustafaToy.RestoranApp\\RestoranApp.Wpf\\Helpers\\ExceptionHandler.cs",
+              "RelativeToolTip": "RestoranApp.Wpf\\Helpers\\ExceptionHandler.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAACQAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-20T09:28:05.415Z"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 1241,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+C:\Users\yunus\Desktop\Masaüstü\Mission Mezuniyet\Görsel 3\YunusMustafaToy.RestoranApp\RestoranApp.DataAccessLayer\bin\Debug\net8.0\RestoranApp.DataAccessLayer.deps.json
+C:\Users\yunus\Desktop\Masaüstü\Mission Mezuniyet\Görsel 3\YunusMustafaToy.RestoranApp\RestoranApp.DataAccessLayer\bin\Debug\net8.0\RestoranApp.DataAccessLayer.runtimeconfig.json
+C:\Users\yunus\Desktop\Masaüstü\Mission Mezuniyet\Görsel 3\YunusMustafaToy.RestoranApp\RestoranApp.DataAccessLayer\bin\Debug\net8.0\RestoranApp.DataAccessLayer.dll
+C:\Users\yunus\Desktop\Masaüstü\Mission Mezuniyet\Görsel 3\YunusMustafaToy.RestoranApp\RestoranApp.DataAccessLayer\bin\Debug\net8.0\RestoranApp.DataAccessLayer.pdb
+C:\Users\yunus\Desktop\Masaüstü\Mission Mezuniyet\Görsel 3\YunusMustafaToy.RestoranApp\RestoranApp.DataAccessLayer\bin\Debug\net8.0\RestoranApp.EntityLayer.dll
+C:\Users\yunus\Desktop\Masaüstü\Mission Mezuniyet\Görsel 3\YunusMustafaToy.RestoranApp\RestoranApp.DataAccessLayer\bin\Debug\net8.0\RestoranApp.EntityLayer.pdb
+C:\Users\yunus\Desktop\Masaüstü\Mission Mezuniyet\Görsel 3\YunusMustafaToy.RestoranApp\RestoranApp.DataAccessLayer\obj\Debug\net8.0\RestoranApp.DataAccessLayer.csproj.AssemblyReference.cache
+C:\Users\yunus\Desktop\Masaüstü\Mission Mezuniyet\Görsel 3\YunusMustafaToy.RestoranApp\RestoranApp.DataAccessLayer\obj\Debug\net8.0\RestoranApp.DataAccessLayer.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\yunus\Desktop\Masaüstü\Mission Mezuniyet\Görsel 3\YunusMustafaToy.RestoranApp\RestoranApp.DataAccessLayer\obj\Debug\net8.0\RestoranApp.DataAccessLayer.AssemblyInfoInputs.cache
+C:\Users\yunus\Desktop\Masaüstü\Mission Mezuniyet\Görsel 3\YunusMustafaToy.RestoranApp\RestoranApp.DataAccessLayer\obj\Debug\net8.0\RestoranApp.DataAccessLayer.AssemblyInfo.cs
+C:\Users\yunus\Desktop\Masaüstü\Mission Mezuniyet\Görsel 3\YunusMustafaToy.RestoranApp\RestoranApp.DataAccessLayer\obj\Debug\net8.0\RestoranApp.DataAccessLayer.csproj.CoreCompileInputs.cache
+C:\Users\yunus\Desktop\Masaüstü\Mission Mezuniyet\Görsel 3\YunusMustafaToy.RestoranApp\RestoranApp.DataAccessLayer\obj\Debug\net8.0\Restoran.AB330623.Up2Date
+C:\Users\yunus\Desktop\Masaüstü\Mission Mezuniyet\Görsel 3\YunusMustafaToy.RestoranApp\RestoranApp.DataAccessLayer\obj\Debug\net8.0\RestoranApp.DataAccessLayer.dll
+C:\Users\yunus\Desktop\Masaüstü\Mission Mezuniyet\Görsel 3\YunusMustafaToy.RestoranApp\RestoranApp.DataAccessLayer\obj\Debug\net8.0\refint\RestoranApp.DataAccessLayer.dll
+C:\Users\yunus\Desktop\Masaüstü\Mission Mezuniyet\Görsel 3\YunusMustafaToy.RestoranApp\RestoranApp.DataAccessLayer\obj\Debug\net8.0\RestoranApp.DataAccessLayer.pdb
+C:\Users\yunus\Desktop\Masaüstü\Mission Mezuniyet\Görsel 3\YunusMustafaToy.RestoranApp\RestoranApp.DataAccessLayer\obj\Debug\net8.0\RestoranApp.DataAccessLayer.genruntimeconfig.cache
+C:\Users\yunus\Desktop\Masaüstü\Mission Mezuniyet\Görsel 3\YunusMustafaToy.RestoranApp\RestoranApp.DataAccessLayer\obj\Debug\net8.0\ref\RestoranApp.DataAccessLayer.dll
+C:\Users\yunus\Desktop\Masaüstü\Mission_Mezuniyet\Görsel 3\YunusMustafaToy.RestoranApp\RestoranApp.DataAccessLayer\bin\Debug\net8.0\RestoranApp.DataAccessLayer.deps.json
+C:\Users\yunus\Desktop\Masaüstü\Mission_Mezuniyet\Görsel 3\YunusMustafaToy.RestoranApp\RestoranApp.DataAccessLayer\bin\Debug\net8.0\RestoranApp.DataAccessLayer.runtimeconfig.json
+C:\Users\yunus\Desktop\Masaüstü\Mission_Mezuniyet\Görsel 3\YunusMustafaToy.RestoranApp\RestoranApp.DataAccessLayer\bin\Debug\net8.0\RestoranApp.DataAccessLayer.dll
+C:\Users\yunus\Desktop\Masaüstü\Mission_Mezuniyet\Görsel 3\YunusMustafaToy.RestoranApp\RestoranApp.DataAccessLayer\bin\Debug\net8.0\RestoranApp.DataAccessLayer.pdb
+C:\Users\yunus\Desktop\Masaüstü\Mission_Mezuniyet\Görsel 3\YunusMustafaToy.RestoranApp\RestoranApp.DataAccessLayer\bin\Debug\net8.0\RestoranApp.EntityLayer.dll
+C:\Users\yunus\Desktop\Masaüstü\Mission_Mezuniyet\Görsel 3\YunusMustafaToy.RestoranApp\RestoranApp.DataAccessLayer\bin\Debug\net8.0\RestoranApp.EntityLayer.pdb
+C:\Users\yunus\Desktop\Masaüstü\Mission_Mezuniyet\Görsel 3\YunusMustafaToy.RestoranApp\RestoranApp.DataAccessLayer\obj\Debug\net8.0\RestoranApp.DataAccessLayer.csproj.AssemblyReference.cache
+C:\Users\yunus\Desktop\Masaüstü\Mission_Mezuniyet\Görsel 3\YunusMustafaToy.RestoranApp\RestoranApp.DataAccessLayer\obj\Debug\net8.0\RestoranApp.DataAccessLayer.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\yunus\Desktop\Masaüstü\Mission_Mezuniyet\Görsel 3\YunusMustafaToy.RestoranApp\RestoranApp.DataAccessLayer\obj\Debug\net8.0\RestoranApp.DataAccessLayer.AssemblyInfoInputs.cache
+C:\Users\yunus\Desktop\Masaüstü\Mission_Mezuniyet\Görsel 3\YunusMustafaToy.RestoranApp\RestoranApp.DataAccessLayer\obj\Debug\net8.0\RestoranApp.DataAccessLayer.AssemblyInfo.cs
+C:\Users\yunus\Desktop\Masaüstü\Mission_Mezuniyet\Görsel 3\YunusMustafaToy.RestoranApp\RestoranApp.DataAccessLayer\obj\Debug\net8.0\RestoranApp.DataAccessLayer.csproj.CoreCompileInputs.cache
+C:\Users\yunus\Desktop\Masaüstü\Mission_Mezuniyet\Görsel 3\YunusMustafaToy.RestoranApp\RestoranApp.DataAccessLayer\obj\Debug\net8.0\Restoran.AB330623.Up2Date
+C:\Users\yunus\Desktop\Masaüstü\Mission_Mezuniyet\Görsel 3\YunusMustafaToy.RestoranApp\RestoranApp.DataAccessLayer\obj\Debug\net8.0\RestoranApp.DataAccessLayer.dll
+C:\Users\yunus\Desktop\Masaüstü\Mission_Mezuniyet\Görsel 3\YunusMustafaToy.RestoranApp\RestoranApp.DataAccessLayer\obj\Debug\net8.0\refint\RestoranApp.DataAccessLayer.dll
+C:\Users\yunus\Desktop\Masaüstü\Mission_Mezuniyet\Görsel 3\YunusMustafaToy.RestoranApp\RestoranApp.DataAccessLayer\obj\Debug\net8.0\RestoranApp.DataAccessLayer.pdb
+C:\Users\yunus\Desktop\Masaüstü\Mission_Mezuniyet\Görsel 3\YunusMustafaToy.RestoranApp\RestoranApp.DataAccessLayer\obj\Debug\net8.0\RestoranApp.DataAccessLayer.genruntimeconfig.cache
+C:\Users\yunus\Desktop\Masaüstü\Mission_Mezuniyet\Görsel 3\YunusMustafaToy.RestoranApp\RestoranApp.DataAccessLayer\obj\Debug\net8.0\ref\RestoranApp.DataAccessLayer.dll

@@ -1,0 +1,206 @@
+﻿<UserControl x:Class="RestoranApp.Wpf.Views.KullaniciViews.KullaniciListView"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+             xmlns:materialDesign="http://materialdesigninxaml.net/winfx/xaml/themes"
+             mc:Ignorable="d"
+             d:DesignHeight="700" d:DesignWidth="1000">
+
+    <Grid Margin="24">
+        <Grid.RowDefinitions>
+            <!-- Başlık -->
+            <RowDefinition Height="Auto"/>
+            <!-- Form kartı -->
+            <RowDefinition Height="Auto"/>
+            <!-- DataGrid -->
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+
+        <!-- ══════════════════════════════════════════ -->
+        <!--                  BAŞLIK                    -->
+        <!-- ══════════════════════════════════════════ -->
+        <StackPanel Grid.Row="0"
+                    Orientation="Horizontal"
+                    Margin="0,0,0,20">
+            <materialDesign:PackIcon Kind="AccountGroup"
+                                     Width="28" Height="28"
+                                     Foreground="#1565C0"
+                                     VerticalAlignment="Center"
+                                     Margin="0,0,12,0"/>
+            <TextBlock Text="Kullanıcı Yönetimi"
+                       FontSize="22"
+                       FontWeight="Bold"
+                       Foreground="#1A1A2E"
+                       VerticalAlignment="Center"/>
+        </StackPanel>
+
+        <!-- ══════════════════════════════════════════ -->
+        <!--                 FORM KARTI                 -->
+        <!-- ══════════════════════════════════════════ -->
+        <materialDesign:Card Grid.Row="1"
+                             Padding="24"
+                             Margin="0,0,0,20"
+                             UniformCornerRadius="10"
+                             materialDesign:ElevationAssist.Elevation="Dp2">
+            <Grid>
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="Auto"/>
+                    <RowDefinition Height="Auto"/>
+                </Grid.RowDefinitions>
+
+                <!-- Form Alanları -->
+                <Grid Grid.Row="0">
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="*"/>
+                        <ColumnDefinition Width="16"/>
+                        <ColumnDefinition Width="*"/>
+                        <ColumnDefinition Width="16"/>
+                        <ColumnDefinition Width="*"/>
+                        <ColumnDefinition Width="16"/>
+                        <ColumnDefinition Width="*"/>
+                    </Grid.ColumnDefinitions>
+
+                    <TextBox Grid.Column="0"
+                             Style="{StaticResource MaterialDesignOutlinedTextBox}"
+                             materialDesign:HintAssist.Hint="Ad Soyad"
+                             Height="56"
+                             Text="{Binding AdSoyad, UpdateSourceTrigger=PropertyChanged}"/>
+
+                    <TextBox Grid.Column="2"
+                             Style="{StaticResource MaterialDesignOutlinedTextBox}"
+                             materialDesign:HintAssist.Hint="Kullanıcı Adı"
+                             Height="56"
+                             Text="{Binding KullaniciAdi, UpdateSourceTrigger=PropertyChanged}"/>
+
+                    <TextBox Grid.Column="4"
+                             Style="{StaticResource MaterialDesignOutlinedTextBox}"
+                             materialDesign:HintAssist.Hint="Şifre"
+                             Height="56"
+                             Text="{Binding Sifre, UpdateSourceTrigger=PropertyChanged}"/>
+
+                    <ComboBox Grid.Column="6"
+                              Style="{StaticResource MaterialDesignOutlinedComboBox}"
+                              materialDesign:HintAssist.Hint="Rol"
+                              Height="56"
+                              ItemsSource="{Binding Roller}"
+                              SelectedItem="{Binding SelectedRol}"/>
+                </Grid>
+
+                <!-- Butonlar -->
+                <StackPanel Grid.Row="1"
+                            Orientation="Horizontal"
+                            HorizontalAlignment="Right"
+                            Margin="0,16,0,0">
+
+                    <!-- Temizle -->
+                    <Button Style="{StaticResource MaterialDesignOutlinedButton}"
+                            Height="40"
+                            Margin="0,0,8,0"
+                            Padding="20,0"
+                            Command="{Binding RefreshCommand}"
+                            Foreground="#6B7280"
+                            BorderBrush="#D1D5DB">
+                        <StackPanel Orientation="Horizontal">
+                            <materialDesign:PackIcon Kind="Refresh"
+                                                     Width="18" Height="18"
+                                                     Margin="0,0,8,0"
+                                                     VerticalAlignment="Center"/>
+                            <TextBlock Text="Yenile" VerticalAlignment="Center"/>
+                        </StackPanel>
+                    </Button>
+
+                    <!-- Ekle -->
+                    <Button Style="{StaticResource MaterialDesignRaisedButton}"
+                            Height="40"
+                            Margin="0,0,8,0"
+                            Padding="20,0"
+                            Background="#1565C0"
+                            BorderBrush="#1565C0"
+                            Command="{Binding InsertCommand}"
+                            materialDesign:ButtonAssist.CornerRadius="6">
+                        <StackPanel Orientation="Horizontal">
+                            <materialDesign:PackIcon Kind="AccountPlus"
+                                                     Width="18" Height="18"
+                                                     Margin="0,0,8,0"
+                                                     VerticalAlignment="Center"/>
+                            <TextBlock Text="Ekle" VerticalAlignment="Center"/>
+                        </StackPanel>
+                    </Button>
+
+                    <!-- Güncelle -->
+                    <Button Style="{StaticResource MaterialDesignRaisedButton}"
+                            Height="40"
+                            Margin="0,0,8,0"
+                            Padding="20,0"
+                            Background="#2E7D32"
+                            BorderBrush="#2E7D32"
+                            Command="{Binding UpdateCommand}"
+                            materialDesign:ButtonAssist.CornerRadius="6">
+                        <StackPanel Orientation="Horizontal">
+                            <materialDesign:PackIcon Kind="AccountEdit"
+                                                     Width="18" Height="18"
+                                                     Margin="0,0,8,0"
+                                                     VerticalAlignment="Center"/>
+                            <TextBlock Text="Güncelle" VerticalAlignment="Center"/>
+                        </StackPanel>
+                    </Button>
+
+                    <!-- Sil -->
+                    <Button Style="{StaticResource MaterialDesignRaisedButton}"
+                            Height="40"
+                            Padding="20,0"
+                            Background="#C62828"
+                            BorderBrush="#C62828"
+                            Command="{Binding DeleteCommand}"
+                            materialDesign:ButtonAssist.CornerRadius="6">
+                        <StackPanel Orientation="Horizontal">
+                            <materialDesign:PackIcon Kind="AccountRemove"
+                                                     Width="18" Height="18"
+                                                     Margin="0,0,8,0"
+                                                     VerticalAlignment="Center"/>
+                            <TextBlock Text="Sil" VerticalAlignment="Center"/>
+                        </StackPanel>
+                    </Button>
+
+                </StackPanel>
+            </Grid>
+        </materialDesign:Card>
+
+        <!-- ══════════════════════════════════════════ -->
+        <!--                 DATA GRID                  -->
+        <!-- ══════════════════════════════════════════ -->
+        <materialDesign:Card Grid.Row="2"
+                             UniformCornerRadius="10"
+                             materialDesign:ElevationAssist.Elevation="Dp2">
+            <DataGrid ItemsSource="{Binding Items}"
+                      SelectedItem="{Binding SelectedItem}"
+                      AutoGenerateColumns="False"
+                      CanUserAddRows="False"
+                      CanUserDeleteRows="False"
+                      IsReadOnly="True"
+                      SelectionMode="Single"
+                      materialDesign:DataGridAssist.ColumnHeaderPadding="16 12 16 12"
+                      Style="{StaticResource MaterialDesignDataGrid}"
+                      RowStyle="{StaticResource MaterialDesignDataGridRow}"
+                      ColumnHeaderStyle="{StaticResource MaterialDesignDataGridColumnHeader}">
+
+                <DataGrid.Columns>
+                    <DataGridTextColumn Header="Ad Soyad"
+                                        Binding="{Binding AdSoyad}"
+                                        Width="*"/>
+                    <DataGridTextColumn Header="Kullanıcı Adı"
+                                        Binding="{Binding KullaniciAdi}"
+                                        Width="*"/>
+                    <DataGridTextColumn Header="Şifre"
+                                        Binding="{Binding Sifre}"
+                                        Width="*"/>
+                    <DataGridTextColumn Header="Rol"
+                                        Binding="{Binding Rol}"
+                                        Width="150"/>
+                </DataGrid.Columns>
+            </DataGrid>
+        </materialDesign:Card>
+
+    </Grid>
+</UserControl>
